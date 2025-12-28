@@ -1,0 +1,9 @@
+[package]
+name = "chip-8"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+minifb = "0.19"
+rodio = "0.14"
+rand = "0.8"
